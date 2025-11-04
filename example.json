@@ -1,0 +1,64 @@
+{
+  "mission": {
+    "name": "Artemis III",
+    "launch_date": "2026-09-01",
+    "status": "planned",
+    "duration_days": 30,
+    "budget_millions": 93000,
+    "is_crewed": true
+  },
+  "crew": [
+    {
+      "name": "Commander Sarah Chen",
+      "role": "Commander",
+      "nationality": "USA",
+      "missions_completed": 2,
+      "specialization": "Orbital Mechanics"
+    },
+    {
+      "name": "Dr. James Martinez",
+      "role": "Pilot",
+      "nationality": "USA",
+      "missions_completed": 1,
+      "specialization": "Aerospace Engineering"
+    },
+    {
+      "name": "Dr. Yuki Tanaka",
+      "role": "Mission Specialist",
+      "nationality": "Japan",
+      "missions_completed": 0,
+      "specialization": "Lunar Geology"
+    },
+    {
+      "name": "Emma Schmidt",
+      "role": "Mission Specialist",
+      "nationality": "Germany",
+      "missions_completed": 1,
+      "specialization": "Robotics"
+    }
+  ],
+  "objectives": [
+    "Establish lunar base camp",
+    "Conduct geological surveys",
+    "Test new life support systems",
+    "Deploy communication satellites"
+  ],
+  "spacecraft": {
+    "name": "Orion MPCV",
+    "manufacturer": "Lockheed Martin",
+    "capacity": 4,
+    "systems": {
+      "propulsion": "Aerojet Rocketdyne RL10",
+      "life_support": "ECLSS Mark IV",
+      "power": "Solar arrays + batteries"
+    }
+  },
+  "landing_site": {
+    "name": "Shackleton Crater",
+    "coordinates": {
+      "latitude": -89.9,
+      "longitude": 0.0
+    },
+    "elevation_meters": 4200
+  }
+}
